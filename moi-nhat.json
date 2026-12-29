@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.2.3\",\"date\":\"29/12/2026\",\"notes\":[\"Biểu tượng DataPDF có viền đỏ mỏng, gọn hơn\",\"Sửa lỗi tệp PDF vẫn mang biểu tượng xanh trên một số máy\"],\"file\":\"DataPDF-1.2.3.capnhat\",\"size\":8513543,\"sha256\":\"e4320040609332b0e616c389131ca9c1e083f6598cc95c3879ee8a03e52589a2\"}",
- "sig": "hmcKQQqeoiQeiAiBeJE4dlrUoLsidnvE1M1+1/RcqE6pqrEsB/98kS2XavJyQhIvcriDI+i7fwuGRcymXcrSCw=="
+ "info": "{\"version\":\"1.2.4\",\"date\":\"29/12/2026\",\"notes\":[\"Biểu tượng tệp PDF mới có chữ PT và dải đỏ\",\"Biểu tượng DataPDF viền đỏ mỏng, gọn hơn\",\"Sửa lỗi tệp PDF vẫn mang biểu tượng xanh trên một số máy\"],\"file\":\"DataPDF-1.2.4.capnhat\",\"size\":8519546,\"sha256\":\"ca400fce6a258dbbd722cd7ec44eb68a9a045726e14ce966a9834c92e05db7fa\"}",
+ "sig": "KXoWUymyY13jQmeq8W1FI3Ghjj46JGiLWM/EBCNnwz2qBiZuiZRTL1hfqOdb9RBNMxJaz+Qw5oE/jUZlx0NAAw=="
 }

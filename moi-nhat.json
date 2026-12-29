@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.2.4\",\"date\":\"29/12/2026\",\"notes\":[\"Biểu tượng tệp PDF mới có chữ PT và dải đỏ\",\"Biểu tượng DataPDF viền đỏ mỏng, gọn hơn\",\"Sửa lỗi tệp PDF vẫn mang biểu tượng xanh trên một số máy\"],\"file\":\"DataPDF-1.2.4.capnhat\",\"size\":8519546,\"sha256\":\"ca400fce6a258dbbd722cd7ec44eb68a9a045726e14ce966a9834c92e05db7fa\"}",
- "sig": "KXoWUymyY13jQmeq8W1FI3Ghjj46JGiLWM/EBCNnwz2qBiZuiZRTL1hfqOdb9RBNMxJaz+Qw5oE/jUZlx0NAAw=="
+ "info": "{\"version\":\"1.3.0\",\"date\":\"29/12/2026\",\"notes\":[\"Thêm bản quyền theo máy: dùng thử đủ tính năng 6 tháng, kích hoạt vĩnh viễn bằng mã\",\"Hết 6 tháng vẫn mở xem và in được\"],\"file\":\"DataPDF-1.3.0.capnhat\",\"size\":8523760,\"sha256\":\"7f40e59b984cd932e57b330af435770dcb5037b6dacebfc5afcf5c2a143cd31d\"}",
+ "sig": "rNcLbHdx7wUs/i+KB5HEBgGLKZ6Fpf5C8mjvpSd1MMkwOxhBg1kMm+JoPKgSYWxa2j9PL9cONqL8Y6CmxGoUAg=="
 }

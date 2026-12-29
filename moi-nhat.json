@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.1.1\",\"date\":\"29/12/2026\",\"notes\":[\"Thêm phần Giới thiệu và thông tin tác giả\"],\"file\":\"DataPDF-1.1.1.capnhat\",\"size\":8493992,\"sha256\":\"00f40789ae624fabbd427d74ab4f776e03b78f142d1a2a3b237384a9de29438d\"}",
- "sig": "pGb6XPFIDwAofGPlifYEhhtWfZ+EPajLXJgISMuzmveLqvTQiZHK9n1EW3Gn30Y1fcujUzPFS2RYHBVLrTfgCQ=="
+ "info": "{\"version\":\"1.2.0\",\"date\":\"29/12/2026\",\"notes\":[\"Biểu tượng DataPDF và tệp PDF màu đỏ cho dễ nhận\",\"Tự hiện thông báo khi có bản mới, chọn cập nhật ngay hoặc để sau\"],\"file\":\"DataPDF-1.2.0.capnhat\",\"size\":8511462,\"sha256\":\"e7721c4b4a33dadba543c694db17a760f6d46dfce4db56c37940b2b600ba726e\"}",
+ "sig": "rktExanclGpUS7RKarHAvDDnoZnutYQjm3V8GjBTkF2dVf3aa0WkzUVVlpYYMo3VWT8TN1JhePsDwmY+UlENAg=="
 }

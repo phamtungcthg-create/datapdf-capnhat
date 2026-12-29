@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.2.1\",\"date\":\"29/12/2026\",\"notes\":[\"Biểu tượng DataPDF và tệp PDF màu đỏ cho dễ nhận\",\"Tự hiện thông báo khi có bản mới, chọn cập nhật ngay hoặc để sau\"],\"file\":\"DataPDF-1.2.1.capnhat\",\"size\":8511513,\"sha256\":\"e7ae92231d2f15b970487536467089d17b8df7369f053d4869ebea8ba01de7bd\"}",
- "sig": "He72bkBGDDPRIL1tjCWx9tSzgGxV3jRKTIornS2UMwC8BQ7Bi6YhANJ8jTLYUWgmrFxewLdfynaMbjFFPLekAA=="
+ "info": "{\"version\":\"1.2.2\",\"date\":\"29/12/2026\",\"notes\":[\"Sửa lỗi tệp PDF vẫn mang biểu tượng xanh trên một số máy\"],\"file\":\"DataPDF-1.2.2.capnhat\",\"size\":8513108,\"sha256\":\"76a3166f3c82077871d740bae0e5a47f22bcd3f0bc6dfc966d5ff708d17a06d4\"}",
+ "sig": "KplCTXj3qIqRWDhPfxat5cVPBsw745c+4Qp6jyPhWKwiZ9ZTItgQq/kc6pnKCikmIB5VZV33pRP1cP3OKxHMCw=="
 }

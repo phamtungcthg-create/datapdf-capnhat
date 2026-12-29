@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.2.0\",\"date\":\"29/12/2026\",\"notes\":[\"Biểu tượng DataPDF và tệp PDF màu đỏ cho dễ nhận\",\"Tự hiện thông báo khi có bản mới, chọn cập nhật ngay hoặc để sau\"],\"file\":\"DataPDF-1.2.0.capnhat\",\"size\":8511462,\"sha256\":\"e7721c4b4a33dadba543c694db17a760f6d46dfce4db56c37940b2b600ba726e\"}",
- "sig": "rktExanclGpUS7RKarHAvDDnoZnutYQjm3V8GjBTkF2dVf3aa0WkzUVVlpYYMo3VWT8TN1JhePsDwmY+UlENAg=="
+ "info": "{\"version\":\"1.2.1\",\"date\":\"29/12/2026\",\"notes\":[\"Biểu tượng DataPDF và tệp PDF màu đỏ cho dễ nhận\",\"Tự hiện thông báo khi có bản mới, chọn cập nhật ngay hoặc để sau\"],\"file\":\"DataPDF-1.2.1.capnhat\",\"size\":8511513,\"sha256\":\"e7ae92231d2f15b970487536467089d17b8df7369f053d4869ebea8ba01de7bd\"}",
+ "sig": "He72bkBGDDPRIL1tjCWx9tSzgGxV3jRKTIornS2UMwC8BQ7Bi6YhANJ8jTLYUWgmrFxewLdfynaMbjFFPLekAA=="
 }

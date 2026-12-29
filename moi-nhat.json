@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.1.0\",\"date\":\"29/12/2026\",\"notes\":[\"Đổi tên thành DataPDF\",\"Bôi đen chữ dừng đúng ở chỗ con trỏ, chép đúng phần đã tô\",\"Nén tệp về dưới 5 MB hoặc dung lượng tự chọn\",\"Cập nhật ngay trong phần mềm\"],\"file\":\"DataPDF-1.1.0.capnhat\",\"size\":8493860,\"sha256\":\"ca804589a7b628850030ca32baccbfc41ddbc4de294a2fc364b116a0ef705f90\"}",
- "sig": "gwNGeO/9ERLHzpjQ+vnNptcEMhKcYRv7JrSz/4VdyqM63gOpTVlpwHTw77rOCj5TeLAl0QzFYqRQMy0ZjEWfDg=="
+ "info": "{\"version\":\"1.1.1\",\"date\":\"29/12/2026\",\"notes\":[\"Thêm phần Giới thiệu và thông tin tác giả\"],\"file\":\"DataPDF-1.1.1.capnhat\",\"size\":8493992,\"sha256\":\"00f40789ae624fabbd427d74ab4f776e03b78f142d1a2a3b237384a9de29438d\"}",
+ "sig": "pGb6XPFIDwAofGPlifYEhhtWfZ+EPajLXJgISMuzmveLqvTQiZHK9n1EW3Gn30Y1fcujUzPFS2RYHBVLrTfgCQ=="
 }

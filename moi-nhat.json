@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.3.0\",\"date\":\"29/12/2026\",\"notes\":[\"Thêm bản quyền theo máy: dùng thử đủ tính năng 6 tháng, kích hoạt vĩnh viễn bằng mã\",\"Hết 6 tháng vẫn mở xem và in được\"],\"file\":\"DataPDF-1.3.0.capnhat\",\"size\":8523760,\"sha256\":\"7f40e59b984cd932e57b330af435770dcb5037b6dacebfc5afcf5c2a143cd31d\"}",
- "sig": "rNcLbHdx7wUs/i+KB5HEBgGLKZ6Fpf5C8mjvpSd1MMkwOxhBg1kMm+JoPKgSYWxa2j9PL9cONqL8Y6CmxGoUAg=="
+ "info": "{\"version\":\"1.3.1\",\"date\":\"01/01/2027\",\"notes\":[\"Biểu tượng DataPDF mới hình chữ D, không còn giống tệp PDF\"],\"file\":\"DataPDF-1.3.1.capnhat\",\"size\":8524353,\"sha256\":\"0e727799da82b37d0295c49015240d828f20ad0fc7adad19ff1e4774fca10ea1\"}",
+ "sig": "DnYMXU2qHfcVAwB4/SKJJ6fgvEKaJMt03SerKQYymdxl7ADIB9DWW4yySG2QENQGVYQlUNOc5JTnMFC3mRkEDw=="
 }
